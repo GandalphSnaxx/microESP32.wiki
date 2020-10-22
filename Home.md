@@ -7,6 +7,7 @@ The list of features on the μESP32 Dev board:
 * ESP32-Pico-D4 processor
 * Wifi or Bluetooth antenna
 * CP2102 USB to UART converter with dual transistors for programming
+* 4MB PSRAM
 * USBC connector
 * Two 600mA 3.3V low-dropout voltage regulators
 * 2A fuse for the USB power line
@@ -22,8 +23,8 @@ The list of features on the μESP32 Dev board:
 ## Pinout diagram
 
 ## Getting started
+The μESP32 can be treated like any other ESP32 development board and as such, it can be programmed using the Arduino IDE, PlatformIO extension to VSCode, and the Espressif IDE. If you are using the Arduino IDE or PlatformIO, the proper extensions and board definitions must be installed.
+### Arduino IDE
 
-## Arduino IDE
-
-## PlatformIO
+### PlatformIO
 
